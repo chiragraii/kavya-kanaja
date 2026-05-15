@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಕಾವ್ಯ-ಕಣಜ</string>
+    <string name="app_name_english">Kavya Kanaja</string>
+    <string name="poetry_granary">Poetry Granary</string>
+
+    <!-- Navigation Labels -->
+    <string name="nav_today">ಇಂದು</string>
+    <string name="nav_today_en">Today</string>
+    <string name="nav_library">ಗ್ರಂಥಾಲಯ</string>
+    <string name="nav_library_en">Library</string>
+    <string name="nav_poets">ಕವಿಗಳು</string>
+    <string name="nav_poets_en">Poets</string>
+
+    <!-- Top Bar Titles -->
+    <string name="title_home">ಕಾವ್ಯ-ಕಣಜ</string>
+    <string name="title_library">ಗ್ರಂಥಾಲಯ</string>
+    <string name="title_poets">ಕವಿಗಳು</string>
+    <string name="title_read_poem">ಓದುವಿಕೆ</string>
+    <string name="title_poet_profile">ಕವಿ ಪರಿಚಯ</string>
+
+    <!-- Screen Content Labels -->
+    <string name="poems_count">%1$d ಕವನಗಳು</string>
+    <string name="stat_poems">ಕವನಗಳು</string>
+    <string name="stat_poets">ಕವಿಗಳು</string>
+    <string name="stat_eras">ಯುಗಗಳು</string>
+    <string name="browse">ಬ್ರೌಸ್</string>
+    <string name="poem_of_the_day">ಇಂದಿನ ಕವನ</string>
+    <string name="poet_corner">ಕವಿಗಳ ಮೂಲೆ</string>
+    <string name="recent_additions">ಹೊಸದಾಗಿ ಸೇರ್ಪಡೆಗೊಂಡವು</string>
+    <string name="biography">ಜೀವನ ಚರಿತ್ರೆ</string>
+    <string name="famous_works">ಪ್ರಸಿದ್ಧ ಕೃತಿಗಳು</string>
+    <string name="bhavartha">ಭಾವಾರ್ಥ</string>
+    <string name="open_profile">ಪ್ರೊಫೈಲ್ ಓಪನ್ ಮಾಡಿ</string>
+    <string name="search_hint">ಕವನ ಅಥವಾ ಕವಿಯ ಹೆಸರನ್ನು ಹುಡುಕಿ</string>
+    <string name="era_filter">ಯುಗ</string>
+    <string name="genre_filter">ಪ್ರಕಾರ</string>
+    <string name="all">ಎಲ್ಲಾ</string>
+    <string name="no_poems_found">ಯಾವುದೇ ಕವನಗಳು ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="poem_not_found">ಕವನ ಸಿಗಲಿಲ್ಲ</string>
+    <string name="poet_not_found">ಕವಿ ಸಿಗಲಿಲ್ಲ</string>
+
+    <!-- Voice & Audio Labels -->
+    <string name="voice_assistant">ಧ್ವನಿ ಸಹಾಯಕ</string>
+    <string name="voice_ready">ಸಿದ್ಧರಾಗಿ...</string>
+    <string name="voice_listening">ಕೇಳಿಸಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ...</string>
+    <string name="voice_thinking">ಯೋಚಿಸುತ್ತಿದ್ದೇನೆ...</string>
+    <string name="cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="listen">ಕೇಳಿ</string>
+    <string name="pause">ವಿರಾಮ</string>
+    <string name="ai_recitation">AI ವಾಚನ</string>
+    <string name="stop_ai">AI ನಿಲ್ಲಿಸಿ</string>
+    <string name="kannada_recitation">ಕನ್ನಡ ವಾಚನ</string>
+    <string name="ai_voice_tts">AI ಧ್ವನಿ (TTS)</string>
+
+    <!-- Error Messages -->
+    <string name="error_audio">ಆಡಿಯೋ ದೋಷ</string>
+    <string name="error_client">ಕ್ಲೈಂಟ್ ದೋಷ</string>
+    <string name="error_permission">ಮೈಕ್ರೊಫೋನ್ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ</string>
+    <string name="error_network">ನೆಟ್‌ವರ್ಕ್ ದೋಷ</string>
+    <string name="error_no_match">ಏನೂ ಕೇಳಿಸಲಿಲ್ಲ</string>
+    <string name="error_busy">ಸೇವೆ ಕಾರ್ಯನಿರತವಾಗಿದೆ</string>
+    <string name="error_unknown">ಧ್ವನಿ ದೋಷ: %1$d</string>
+    <string name="error_not_understood">ಏನೂ ತಿಳಿಯಲಿಲ್ಲ</string>
+    <string name="error_tts_not_ready">AI ಧ್ವನಿ ಸಿದ್ಧವಿಲ್ಲ. Google TTS ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="error_tts_missing_data">ಕನ್ನಡ ಧ್ವನಿ ಮಾಹಿತಿ ಇಲ್ಲ. Google TTS ನಲ್ಲಿ ಸ್ಥಾಪಿಸಿ.</string>
+    <string name="error_tts_playback">TTS ಪ್ಲೇಬ್ಯಾಕ್ ದೋಷ</string>
+    <string name="error_tts_init_failed">AI ಧ್ವನಿ ಪ್ರಾರಂಭ ವಿಫಲವಾಗಿದೆ</string>
+</resources>

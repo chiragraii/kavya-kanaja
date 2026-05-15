@@ -1,0 +1,66 @@
+  [
+  {
+    "id": "basavanna",
+    "name": "Basavanna",
+    "years": "c. 1131-1167",
+    "era": "Vachana",
+    "bio": "A 12th-century philosopher, social reformer, and major voice of Kannada vachana literature. His writing emphasized work, equality, devotion, and ethical community life.",
+    "famousWorks": ["Vachanas", "Anubhava Mantapa tradition"]
+  },
+  {
+    "id": "akka-mahadevi",
+    "name": "Akka Mahadevi",
+    "years": "c. 12th century",
+    "era": "Vachana",
+    "bio": "A celebrated woman saint-poet of the Virashaiva movement. Her vachanas are remembered for spiritual intensity, courage, and a striking inward voice.",
+    "famousWorks": ["Vachanas", "Yoganga Trividhi"]
+  },
+  {
+    "id": "kanakadasa",
+    "name": "Kanakadasa",
+    "years": "c. 1509-1609",
+    "era": "Bhakti",
+    "bio": "A poet, saint, and composer whose Kannada works brought devotion, social criticism, and moral imagination into accessible song forms.",
+    "famousWorks": ["Nalacharitre", "Haribhaktisara", "Ramadhanya Charitre"]
+  },
+  {
+    "id": "purandara-dasa",
+    "name": "Purandara Dasa",
+    "years": "c. 1484-1564",
+    "era": "Bhakti",
+    "bio": "A foundational figure in Carnatic music and Kannada devotional composition. He shaped musical pedagogy and used song to bring devotion into daily life.",
+    "famousWorks": ["Devaranamas", "Carnatic music teaching tradition"]
+  },
+  {
+    "id": "sarvajna",
+    "name": "Sarvajna",
+    "years": "c. 16th century",
+    "era": "Medieval",
+    "bio": "Known for compact tripadis, Sarvajna wrote with wit, clarity, and practical moral insight. His verses remain popular in everyday Kannada speech.",
+    "famousWorks": ["Sarvajna Tripadis"]
+  },
+  {
+    "id": "kuvempu",
+    "name": "Kuvempu",
+    "years": "1904-1994",
+    "era": "Modern",
+    "bio": "Kuppali Venkatappa Puttappa, known as Kuvempu, was a major modern Kannada writer and Jnanpitha awardee whose work gave Kannada literature a vast humanist and nature-rich vision.",
+    "famousWorks": ["Sri Ramayana Darshanam", "Malegalalli Madumagalu", "Kanooru Heggaditi"]
+  },
+  {
+    "id": "bendre",
+    "name": "D. R. Bendre",
+    "years": "1896-1981",
+    "era": "Navodaya",
+    "bio": "Da Ra Bendre was a Jnanpitha-winning Kannada poet known for lyrical power, folk resonance, and philosophical depth in the Navodaya movement.",
+    "famousWorks": ["Naaku Tanti", "Gari", "Sakhigeeta"]
+  },
+  {
+    "id": "kambara",
+    "name": "Chandrashekhara Kambara",
+    "years": "1937-",
+    "era": "Contemporary",
+    "bio": "A playwright, poet, folklorist, and Jnanpitha awardee whose writing brings North Karnataka folk memory, myth, and performance traditions into modern literature.",
+    "famousWorks": ["Jokumaraswamy", "Siri Sampige", "Shivana Dangura"]
+  }
+]

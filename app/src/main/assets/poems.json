@@ -1,0 +1,258 @@
+[
+  {
+    "id": "basava-kayaka",
+    "title": "ಕಾಯಕದ ಬೆಳಕು",
+    "poetId": "basavanna",
+    "poetName": "Basavanna",
+    "era": "Vachana",
+    "genre": "Spiritual",
+    "lines": [
+      "ಕಾಯಕವೇ ಕೈಲಾಸ ಎನ್ನುವ ಮಾತು",
+      "ಕೈ ದುಡಿಯಲಿ ಮನ ಬೆಳಗಲಿ",
+      "ದಾಸೋಹದ ದಾರಿಯಲ್ಲಿ ಬದುಕು ಅರಳಲಿ"
+    ],
+    "summary": "The poem turns work into worship and asks the reader to see dignity in effort, service, and honest living.",
+    "audioAsset": null,
+    "meanings": [
+      {
+        "word": "ಕಾಯಕವೇ",
+        "kannada": "ನಿಷ್ಠೆಯಿಂದ ಮಾಡುವ ಕೆಲಸವೇ ಪೂಜೆಯಂತೆ.",
+        "english": "Work done with devotion."
+      },
+      {
+        "word": "ಕೈಲಾಸ",
+        "kannada": "ಪವಿತ್ರವಾದ, ಮುಕ್ತಿಯ ಅನುಭವವನ್ನು ಸೂಚಿಸುವ ಪದ.",
+        "english": "A sacred state of liberation."
+      },
+      {
+        "word": "ದಾಸೋಹದ",
+        "kannada": "ಇತರರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳುವ ಸೇವಾ ಮನೋಭಾವ.",
+        "english": "The spirit of sharing and service."
+      }
+    ]
+  },
+  {
+    "id": "akka-inner-light",
+    "title": "ಒಳಗಿನ ದೀಪ",
+    "poetId": "akka-mahadevi",
+    "poetName": "Akka Mahadevi",
+    "era": "Vachana",
+    "genre": "Devotional",
+    "lines": [
+      "ಮನದ ಗುಹೆಯಲ್ಲಿ ದೀಪವೊಂದು ಹೊತ್ತಿದೆ",
+      "ಮೌನದ ಹಾದಿಯಲ್ಲಿ ಹೆಜ್ಜೆ ಮಿನುಗಿದೆ",
+      "ಸತ್ಯದ ಸಂಗದಲ್ಲಿ ಜೀವ ಮುಕ್ತವಾಗಿದೆ"
+    ],
+    "summary": "A reflective verse about inner clarity, silence, and the freedom that comes from spiritual truth.",
+    "audioAsset": null,
+    "meanings": [
+      {
+        "word": "ಗುಹೆಯಲ್ಲಿ",
+        "kannada": "ಅಂತರಂಗದ ಆಳದಲ್ಲಿ.",
+        "english": "Inside a hidden inner space."
+      },
+      {
+        "word": "ಮೌನದ",
+        "kannada": "ನಿಶ್ಶಬ್ದತೆ ಮತ್ತು ಧ್ಯಾನದ ಸ್ಥಿತಿ.",
+        "english": "Of silence or contemplation."
+      },
+      {
+        "word": "ಮುಕ್ತವಾಗಿದೆ",
+        "kannada": "ಬಂಧನಗಳಿಂದ ಬಿಡಿಸಿಕೊಂಡಿದೆ.",
+        "english": "Has become free."
+      }
+    ]
+  },
+  {
+    "id": "kanaka-equality",
+    "title": "ಒಂದೇ ನೆಲ",
+    "poetId": "kanakadasa",
+    "poetName": "Kanakadasa",
+    "era": "Bhakti",
+    "genre": "Social",
+    "lines": [
+      "ಒಂದೇ ನೆಲದ ಮೇಲೆ ಎಲ್ಲ ಹೆಜ್ಜೆಗಳು",
+      "ಒಂದೇ ಮಳೆಯಲಿ ಎಲ್ಲ ಹೂಗಳು",
+      "ಒಂದೇ ದಯೆಯಲಿ ಮಾನವನು ದೊಡ್ಡವನಾಗುವನು"
+    ],
+    "summary": "The verse imagines equality through soil, rain, and compassion, echoing the social force of Bhakti poetry.",
+    "audioAsset": null,
+    "meanings": [
+      {
+        "word": "ಹೆಜ್ಜೆಗಳು",
+        "kannada": "ಮಾನವರ ನಡೆ ಮತ್ತು ಜೀವನ ಪಯಣ.",
+        "english": "Footsteps, or the journey of life."
+      },
+      {
+        "word": "ದಯೆಯಲಿ",
+        "kannada": "ಕರುಣೆ ಮತ್ತು ಮಮತೆಯೊಳಗೆ.",
+        "english": "Within compassion."
+      },
+      {
+        "word": "ಮಾನವನು",
+        "kannada": "ಮನುಷ್ಯ.",
+        "english": "A human being."
+      }
+    ]
+  },
+  {
+    "id": "purandara-morning",
+    "title": "ಬೆಳಗಿನ ನಾದ",
+    "poetId": "purandara-dasa",
+    "poetName": "Purandara Dasa",
+    "era": "Bhakti",
+    "genre": "Music",
+    "lines": [
+      "ಬೆಳಗಿನ ಗಾಳಿಯಲ್ಲಿ ನಾದ ಹರಿದಿದೆ",
+      "ಭಕ್ತಿಯ ಮನೆಯಲ್ಲಿ ರಾಗ ಅರಳಿದೆ",
+      "ಸರಳ ಸ್ವರದಲ್ಲಿ ದೈವ ನಗಿದೆ"
+    ],
+    "summary": "A music-centred devotional poem that shows how melody can make faith feel intimate and joyful.",
+    "audioAsset": null,
+    "meanings": [
+      {
+        "word": "ನಾದ",
+        "kannada": "ಸಂಗೀತದ ಶಬ್ದ ಅಥವಾ ಧ್ವನಿ.",
+        "english": "Musical sound."
+      },
+      {
+        "word": "ರಾಗ",
+        "kannada": "ಭಾರತೀಯ ಸಂಗೀತದ ಸ್ವರ ವಿನ್ಯಾಸ.",
+        "english": "A melodic framework."
+      },
+      {
+        "word": "ದೈವ",
+        "kannada": "ದೇವರು ಅಥವಾ ಪವಿತ್ರ ಶಕ್ತಿ.",
+        "english": "The divine."
+      }
+    ]
+  },
+  {
+    "id": "sarvajna-wisdom",
+    "title": "ಮೂರು ಸಾಲಿನ ಮುತ್ತು",
+    "poetId": "sarvajna",
+    "poetName": "Sarvajna",
+    "era": "Medieval",
+    "genre": "Tripadi",
+    "lines": [
+      "ಮಾತು ಮುತ್ತಾದರೆ ಮನವು ಅರಿಯುವುದು",
+      "ಕೇಳುವ ಕಿವಿಯಲಿ ಜ್ಞಾನ ಮೂಡುವುದು",
+      "ಸರಳ ಬುದ್ಧಿಯೇ ಬದುಕಿನ ದೀಪವು"
+    ],
+    "summary": "This tripadi-style verse values clear speech, attentive listening, and practical wisdom.",
+    "audioAsset": null,
+    "meanings": [
+      {
+        "word": "ಮುತ್ತಾದರೆ",
+        "kannada": "ಅಮೂಲ್ಯವಾಗಿದ್ದರೆ.",
+        "english": "If it is precious like a pearl."
+      },
+      {
+        "word": "ಜ್ಞಾನ",
+        "kannada": "ತಿಳುವಳಿಕೆ.",
+        "english": "Knowledge or wisdom."
+      },
+      {
+        "word": "ದೀಪವು",
+        "kannada": "ಬೆಳಕು ಕೊಡುವ ವಸ್ತು; ಇಲ್ಲಿ ಮಾರ್ಗದರ್ಶನ.",
+        "english": "A lamp; here, guidance."
+      }
+    ]
+  },
+  {
+    "id": "kuvempu-nature",
+    "title": "ಮಲೆನಾಡಿನ ಉಸಿರು",
+    "poetId": "kuvempu",
+    "poetName": "Kuvempu",
+    "era": "Modern",
+    "genre": "Nature",
+    "lines": [
+      "ಮಲೆಗಳ ನಡುವೆ ಮೋಡದ ನಗು",
+      "ಕಾಡಿನೊಳಗೆ ಹಕ್ಕಿಯ ಶುಭಾಶಯ",
+      "ಮನದೊಳಗೆ ವಿಶ್ವದ ಸೌಂದರ್ಯ"
+    ],
+    "summary": "A nature lyric that reflects the modern Kannada imagination of landscape, wonder, and universal belonging.",
+    "audioAsset": null,
+    "meanings": [
+      {
+        "word": "ಮಲೆಗಳ",
+        "kannada": "ಬೆಟ್ಟಗಳ ಅಥವಾ ಪರ್ವತಗಳ.",
+        "english": "Of hills or mountains."
+      },
+      {
+        "word": "ಶುಭಾಶಯ",
+        "kannada": "ಆಶೀರ್ವಾದದಂತೆ ಇರುವ ಹಾರೈಕೆ.",
+        "english": "A greeting or good wish."
+      },
+      {
+        "word": "ವಿಶ್ವದ",
+        "kannada": "ಲೋಕದ, ಸಮಸ್ತ ಜಗತ್ತಿನ.",
+        "english": "Of the universe."
+      }
+    ]
+  },
+  {
+    "id": "bendre-rain",
+    "title": "ಮಳೆಯ ಮಾತು",
+    "poetId": "bendre",
+    "poetName": "D. R. Bendre",
+    "era": "Navodaya",
+    "genre": "Lyric",
+    "lines": [
+      "ಮಳೆ ಬಂದು ಮಣ್ಣಿಗೆ ಮಾತು ಹೇಳಿತು",
+      "ಮಣ್ಣು ನಗುತ್ತಾ ಬೀಜ ಎಬ್ಬಿಸಿತು",
+      "ಹೃದಯ ಕೇಳಿತು ಹೊಸ ಹಾಡಿನ ತಾಳ"
+    ],
+    "summary": "A lyrical scene where rain, soil, seed, and song become a single rhythm of renewal.",
+    "audioAsset": null,
+    "meanings": [
+      {
+        "word": "ಮಣ್ಣಿಗೆ",
+        "kannada": "ನೆಲಕ್ಕೆ.",
+        "english": "To the soil."
+      },
+      {
+        "word": "ಬೀಜ",
+        "kannada": "ಗಿಡವಾಗಿ ಬೆಳೆಯುವ ಕಣಿ.",
+        "english": "Seed."
+      },
+      {
+        "word": "ತಾಳ",
+        "kannada": "ಲಯ ಅಥವಾ ರಿದಮ್.",
+        "english": "Rhythm or beat."
+      }
+    ]
+  },
+  {
+    "id": "kambara-village",
+    "title": "ಜಾನಪದದ ಹೆಜ್ಜೆ",
+    "poetId": "kambara",
+    "poetName": "Chandrashekhara Kambara",
+    "era": "Contemporary",
+    "genre": "Folk",
+    "lines": [
+      "ಊರ ಬಾಗಿಲಲ್ಲಿ ಕಥೆ ನಿಂತಿದೆ",
+      "ಡೊಳ್ಳಿನ ಧ್ವನಿಯಲ್ಲಿ ನೆನಪು ಕುಣಿದಿದೆ",
+      "ಜನಪದದ ಹೆಜ್ಜೆಯಲ್ಲಿ ಕಾಲ ಮಾತಾಡಿದೆ"
+    ],
+    "summary": "A folk-toned poem about memory, village performance, and the living pulse of oral tradition.",
+    "audioAsset": null,
+    "meanings": [
+      {
+        "word": "ಬಾಗಿಲಲ್ಲಿ",
+        "kannada": "ಪ್ರವೇಶದ ಸ್ಥಳದಲ್ಲಿ.",
+        "english": "At the doorway."
+      },
+      {
+        "word": "ಡೊಳ್ಳಿನ",
+        "kannada": "ಡೊಳ್ಳು ಎಂಬ ವಾದ್ಯದ.",
+        "english": "Of the drum."
+      },
+      {
+        "word": "ಜನಪದದ",
+        "kannada": "ಜನಸಾಮಾನ್ಯರ ಸಂಸ್ಕೃತಿ ಮತ್ತು ಕಲೆಗಳ.",
+        "english": "Of folk culture."
+      }
+    ]
+  }
+]
